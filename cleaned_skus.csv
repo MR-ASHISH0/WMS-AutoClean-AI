@@ -1,0 +1,6 @@
+sku,product_name,brand,unit,quantity,unit_norm,msku
+SKU001,Tata Salt 1kg,Tata,1 KG,100,1kg,tata-salt-1kg
+SKU002,Tata salt 1Kg,Tata,1kg,50,1kg,tata-salt-1kg
+SKU003,Fortune Oil 1L,Fortune,1 L,80,1l,fortune-oil-1l
+SKU004,fortune oil 1 litre,Fortune,1000 ml,80,1l,fortune-oil-1l
+SKU005,No Name,nan,nan,-5,nan,sku005

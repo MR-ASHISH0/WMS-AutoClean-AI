@@ -1,0 +1,2 @@
+row_index,issue,row_data
+4,Negative quantity,"{'sku': 'SKU005', 'product_name': 'No Name', 'brand': 'nan', 'unit': 'nan', 'quantity': -5, 'unit_norm': 'nan', 'msku': 'sku005'}"
